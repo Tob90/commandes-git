@@ -8,6 +8,7 @@
 - git status : lister des modif ou de verifier le statut du repertoire
 - git log: permet lister ou de voire les series de mofications dans le repertoire
 - git pull : recuperation de modification à distance / en ligne
+- git rebase : recuperation de modification de la branche mère. Les modif de la branche parente sont placees en dessous de la branche courante. Se retrouver d'abor sur la branche sur laquelle on veut récupérer.
 
 ## Quelques commandes Linux
 
