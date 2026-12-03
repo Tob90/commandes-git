@@ -15,6 +15,10 @@
 - pwd: chemin 
 - ls: afficher les repertoires
 - ls -al: afficher tous les dossiers et fichiers
-- touch creer un fichier
+- touch creer un fichier/repertoire
 - cat + fichier : afficher le texte du fichier
+<<<<<<< HEAD
 - echo"message": ecrire un message dans un fichier
+=======
+- echo"message": ecrire un message dans un fichier
+>>>>>>> 9a2a21b (creation de page html)
