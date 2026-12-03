@@ -1,5 +1,5 @@
 ## commandes-git
-- git init : initialiser un depot
+- git init : initialiser un depot/repertoire
 - git branch : creer une branche
 - git add : ajouter un depot
 - git commit: enregistrer un depot en local
