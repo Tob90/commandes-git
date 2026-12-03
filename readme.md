@@ -7,6 +7,7 @@
 - git push : enregistrer un depot en ligne
 - git status : lister des modif ou de verifier le statut du repertoire
 - git log: permet lister ou de voire les series de mofications dans le repertoire
+- git pull : recuperation de modification à distance / en ligne
 
 ## Quelques commandes Linux
 
