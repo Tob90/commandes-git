@@ -16,5 +16,3 @@
 - touch creer un fichier
 - cat + fichier : afficher le texte du fichier
 - echo"message": ecrire un message dans un fichier
-
---
