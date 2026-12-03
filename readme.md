@@ -10,6 +10,7 @@
 - git branch: lister les branches
 - git branch feature/nom du repertoire
 - git checkout feature: basculer d'une branche à une autre
+- git checkout feature -b: creation et bascule sur une autre branche
 
 ## Quelques commandes Linux
 
