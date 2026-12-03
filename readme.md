@@ -1,9 +1,9 @@
 ## commandes-git
 - git init : initialiser un depot/repertoire
-- git branch : creer une branche
+- git branch : creer une branche. Une branche est un repertoire
 - git add : ajouter un depot
 - git commit: enregistrer une modif en local
--- le message importe ici
+- le message importe pour le commit
 - git push : enregistrer un depot en ligne
 - git status : lister des modif ou de verifier le statut du repertoire
 - git log: permet lister ou de voire les series de mofications dans le repertoire
@@ -16,3 +16,5 @@
 - touch creer un fichier
 - cat + fichier : afficher le texte du fichier
 - echo"message": ecrire un message dans un fichier
+
+--
