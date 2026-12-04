@@ -40,3 +40,40 @@ body {
 .nav_link:hover {
     background-color: #eb8282;
 }
+
+.logo:hover {
+    background-color: #18079a;
+}
+
+.footer {
+    text-align: center;
+    margin: 30px ;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: #f57373;
+    border-top: 1px solid #0f3828;
+}
+.sections {
+    margin: 20px;
+    padding: 20px;
+    background-color: #085c7b;
+    border-radius: 5px;
+}
+
+.sous-footer {
+    padding: 10px;
+}
+
+
+.sous-footer .nav_list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.sous-footer .nav_link:hover {
+    background-color: #025e10;
+    border-radius: 15px;
+}
