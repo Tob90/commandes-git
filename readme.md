@@ -11,6 +11,9 @@
 - git branch feature/nom du repertoire :creer une branche
 - git checkout feature/nom de la branche: basculer d'une branche à une autre
 - git checkout feature -b: creation et bascule sur la branche cree
+- git rebase nom du repertoire: recuperer du parent au fils
+- git merge : recuperer du fils au parent
+
 
 ## Quelques commandes Linux
 
