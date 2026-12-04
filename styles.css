@@ -32,7 +32,7 @@ body {
 .nav_link, .logo{
     text-decoration: none;
     color: #131212;
-    padding: 15px;
+    padding: 20px;
     border-radius: 5px;
     transition: background-color 0.3s ease;
 }
