@@ -13,6 +13,9 @@ body {
     padding: 15px;
     border-bottom: 1px solid #eb8282;
     display: flex;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 15px;
 }
 
 .nav {
@@ -50,8 +53,11 @@ body {
     margin: 30px ;
     padding: 20px;
     border-radius: 15px;
-    background-color: #f57373;
+    background-color: #fefbfb;
     border-top: 1px solid #0f3828;
+    color: #2e9f24;
+    font-size: 14px;
+    font-weight: bold;
 }
 .sections {
     margin: 20px;
@@ -67,10 +73,13 @@ body {
 
 .sous-footer .nav_list {
     list-style-type: none;
-    margin: 0;
-    padding: 0;
     display: flex;
     justify-content: center;
+    background-color: #78e7bd;
+    margin-right: 260px;
+    margin-left: 260px;
+    padding: 20px;
+    border-radius: 25px;
 }
 
 .sous-footer .nav_link:hover {
