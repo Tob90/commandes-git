@@ -9,7 +9,7 @@
 - git log: permet lister ou de voire les series de mofications dans le repertoire
 - git branch: lister les branches
 - git branch feature/nom du repertoire
-- git checkout feature: basculer d'une branche à une autre
+- git checkout feature/nom de la branche: basculer d'une branche à une autre
 - git checkout feature -b: creation et bascule sur la branche cree
 
 ## Quelques commandes Linux
