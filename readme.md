@@ -8,7 +8,7 @@
 - git status : lister des modif ou de verifier le statut du repertoire
 - git log: permet lister ou de voire les series de mofications dans le repertoire
 - git branch: lister les branches
-- git branch feature/nom du repertoire
+- git branch feature/nom du repertoire :creer une branche
 - git checkout feature/nom de la branche: basculer d'une branche à une autre
 - git checkout feature -b: creation et bascule sur la branche cree
 
