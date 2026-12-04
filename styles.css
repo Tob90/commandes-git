@@ -9,16 +9,17 @@ body {
     justify-content: space-between;
     align-items: center;
     background-color: #f0f0f0;
-    padding: 15px;
+    padding: 5px;
     border-bottom: 1px solid #eb8282;
     display: flex;
+    margin: 30px;
+    border-radius: 10px;
 }
 
 .nav {
     display: inline;
     justify-content: space-between;
-    align-items: center;
-    
+    align-items: center; 
 }
 
 .nav_list{
@@ -38,4 +39,25 @@ body {
 
 .nav_link:hover {
     background-color: #eb8282;
+}
+
+.logo:hover {
+    background-color: #0fb4e1;
+}
+
+.sections {
+    margin: 30px;
+    padding: 20px;
+    background-color: #d3d6a6;
+    border-radius: 50px;
+    box-shadow: 0 2px 4px #1411111a;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #f37f7f;
+    border-top: 1px solid #eb8282;
+    margin: 30px;
+    border-radius: 15px;
 }
